@@ -128,17 +128,17 @@ const newFr = {
   "us-01": {
     title: "Poverty Point",
     listBlurb: LIST_BLURB["us-01"],
-    cardHook: "Poverty Point",
+    cardHook: "Quatre-vingt-dix jours, haute comme sept étages",
     cardDate: "Archaïque récent",
     place: "Poverty Point, Louisiane",
     lede: "Des tertres monumentaux en Louisiane. Le noyau des tertres, dont Mound A, est le fichier UNESCO / World Heritage Explorer — pas le centroïde du parc OSM.",
-    imageAlt: "Mound A, earthworks de Poverty Point, Louisiane",
+    imageAlt: "Mound A, ouvrages de terre de Poverty Point, Louisiane",
     imageCaption: "Mound A, Poverty Point. Wikimedia Commons.",
     layers: [
       {
         title: LAYER_TITLES[0],
         common: [
-          "Une immense colline de terre — Mound A — se dresse encore parmi les earthworks de Poverty Point.",
+          "Une immense colline de terre — Mound A — se dresse encore parmi les ouvrages de terre de Poverty Point.",
         ],
         advanced: [
           "Coordonnées du noyau des tertres : 32.63694, −91.40639 (UNESCO / World Heritage Explorer).",
@@ -173,14 +173,14 @@ const newFr = {
       },
     ],
     notes: [
-      "Pin UNESCO / World Heritage Explorer : 32.63694, −91.40639.",
+      "Pion UNESCO / World Heritage Explorer : 32.63694, −91.40639.",
       "Photo : Mound A, Wikimedia Commons.",
     ],
   },
   "us-06": {
     title: "Cahokia",
     listBlurb: LIST_BLURB["us-06"],
-    cardHook: "Cahokia",
+    cardHook: "Moins de vingt ans, haute comme dix étages",
     cardDate: "Mississippien",
     place: "Cahokia, Illinois",
     lede: "Monks Mound, la grande colline de terre de Cahokia. Coordonnées : table UNESCO WHC 198.",
@@ -225,14 +225,14 @@ const newFr = {
       },
     ],
     notes: [
-      "Pin UNESCO WHC 198 : 38.659, −90.061.",
+      "Pion UNESCO WHC 198 : 38.659, −90.061.",
       "Photo : Monks Mound, Wikimedia Commons.",
     ],
   },
   "us-07": {
     title: "Watson Brake",
     listBlurb: LIST_BLURB["us-07"],
-    cardHook: "Watson Brake",
+    cardHook: "Onze collines en rond, avant les champs",
     cardDate: "Archaïque moyen",
     place: "Watson Brake, Louisiane",
     lede: "Onze collines de terre en rond, Ouachita Parish, Louisiane. Ceux qui les ont faites chassaient encore. Pas encore de fermes.",
@@ -278,372 +278,528 @@ const newFr = {
       },
     ],
     notes: [
-      "Pin Wikipedia / Wikidata : 32.36842, −92.13139.",
+      "Pion Wikipedia / Wikidata : 32.36842, −92.13139.",
       "Photo : illustration Commons des tertres (pas de photo de terrain libre sur Commons).",
     ],
   },
   kalasasaya: {
-    title: 'Tiwanaku',
-    listBlurb: LIST_BLURB['kalasasaya'],
-    cardHook: 'Tiwanaku',
-    cardDate: 'Tiwanaku',
-    place: 'Tiwanaku, Bolivie',
-    lede: LIST_BLURB['kalasasaya'],
-    imageAlt: 'La Puerta del Sol dans la cour du Kalasasaya, Tiwanaku',
-    imageCaption: 'Kalasasaya / Puerta del Sol, Tiwanaku. Wikimedia Commons.',
+    title: "Tiwanaku",
+    listBlurb: LIST_BLURB["kalasasaya"],
+    cardHook: "Une porte d’une seule pierre, le poids de deux éléphants",
+    cardDate: "Remontée il n’y a pas si longtemps",
+    place: "Tiwanaku, Bolivie",
+    lede: "Toute une porte taillée dans une seule pierre. Elle se tient dans une grande cour de pierres hautes.",
+    imageAlt: "La porte du Soleil dans la cour du Kalasasaya, à Tiwanaku",
+    imageCaption: "Kalasasaya / Puerta del Sol, Tiwanaku. Wikimedia Commons.",
     layers: [
       {
         title: LAYER_TITLES[0],
-        common: ['Toute une porte taillée dans une seule pierre. Elle se tient dans une grande cour de pierres hautes.'],
-        advanced: ['Coordonnées UNESCO : −16.555, −68.673. Un pion : la porte et la cour ensemble.'],
+        common: [
+          "Toute une porte taillée dans une seule pierre. Elle se tient dans une grande cour de pierres hautes.",
+        ],
+        advanced: [
+          "Coordonnées UNESCO : −16.555, −68.673. Un pion : la porte et la cour ensemble.",
+        ],
       },
       {
         title: LAYER_TITLES[1],
-        common: ["La fiche retient la période publiée. Elle n’invente pas une autre date de pose."],
-        advanced: ["Le dossier ne serre pas l’année au-delà du fichier publié."],
+        common: [
+          "On nous dit quinze mille ans. La cour qu’on voit a été remontée il n’y a pas si longtemps.",
+        ],
+        advanced: [
+          "Quinze mille ans est ce qu’on nous dit. Le relevé dit que la cour visible a été remontée il n’y a pas si longtemps.",
+        ],
       },
       {
         title: LAYER_TITLES[2],
-        common: ['Toute une porte taillée dans une seule pierre. Elle se tient dans une grande cour de pierres hautes.'],
-        advanced: ["Le récit le moins étonnant reste au sol : ce qui a été bâti, et ce qui ne l’a pas été."],
+        common: [
+          "Toute une porte taillée dans une seule pierre, aussi lourde que deux éléphants, dans une grande cour de pierres hautes.",
+        ],
+        advanced: [
+          "Le récit le moins étonnant reste au sol : une porte d’une seule pierre, et une cour qui a été remontée.",
+        ],
       },
       {
         title: LAYER_TITLES[3],
-        common: ["Le résidu est ce que le relevé de liste tient déjà. Cette fiche n’invente pas de masse."],
-        advanced: ["Fiche d’attente. La couche 4 garde le titre verrouillé. Pas d’accroche de pion inventée."],
+        common: [
+          "On nous dit quinze mille ans. La cour qu’on voit a été remontée il n’y a pas si longtemps.",
+        ],
+        advanced: [
+          "Le résidu est cet écart. Cette fiche n’invente pas de masse : le relevé dit « aussi lourde que deux éléphants ».",
+        ],
       },
     ],
-    notes: ['Pin UNESCO : −16.555, −68.673.', 'Photo : Wikimedia Commons.'],
+    notes: [
+      "Pion UNESCO : −16.555, −68.673.",
+      "Photo : Wikimedia Commons.",
+    ],
   },
   stonehenge: {
-    title: 'Stonehenge',
-    listBlurb: LIST_BLURB['stonehenge'],
-    cardHook: 'Stonehenge',
-    cardDate: 'Néolithique',
-    place: 'Wiltshire, Angleterre',
-    lede: LIST_BLURB['stonehenge'],
-    imageAlt: 'L’anneau de sarsen à Stonehenge',
-    imageCaption: 'Stonehenge. Wikimedia Commons.',
+    title: "Stonehenge",
+    listBlurb: LIST_BLURB["stonehenge"],
+    cardHook: "Une pierre au sol, environ sept cents kilomètres",
+    cardDate: "Néolithique",
+    place: "Wiltshire, Angleterre",
+    lede: "Des pierres géantes se tiennent en rond, emboîtées comme du bois. Une pierre couchée vient de très loin au nord — bien plus loin que les autres.",
+    imageAlt: "L’anneau de sarsen à Stonehenge",
+    imageCaption: "Stonehenge. Wikimedia Commons.",
     layers: [
       {
         title: LAYER_TITLES[0],
-        common: ['Des pierres géantes se tiennent en rond, emboîtées comme du bois. Une pierre couchée vient de très loin au nord — bien plus loin que les autres.'],
-        advanced: ['Coordonnées UNESCO : 51.179, −1.825. Un pion : l’anneau et la pierre couchée du nord.'],
+        common: [
+          "Des pierres géantes se tiennent en rond, emboîtées comme du bois. Une pierre couchée vient de très loin au nord — bien plus loin que les autres.",
+        ],
+        advanced: [
+          "Coordonnées UNESCO : 51.179, −1.825. Un pion : l’anneau et la pierre couchée du nord.",
+        ],
       },
       {
         title: LAYER_TITLES[1],
-        common: ["La fiche retient la période publiée. Elle n’invente pas une autre date de pose."],
-        advanced: ["Le dossier ne serre pas l’année au-delà du fichier publié."],
+        common: ["Néolithique. Le dossier retient cette période."],
+        advanced: [
+          "Le dossier ne serre pas l’année au-delà du Néolithique publié.",
+        ],
       },
       {
         title: LAYER_TITLES[2],
-        common: ['Des pierres géantes se tiennent en rond, emboîtées comme du bois. Une pierre couchée vient de très loin au nord — bien plus loin que les autres.'],
-        advanced: ["Le récit le moins étonnant reste au sol : ce qui a été bâti, et ce qui ne l’a pas été."],
+        common: [
+          "Des pierres géantes se tiennent en rond, emboîtées comme du bois. Une pierre couchée a voyagé environ sept cents kilomètres, de très loin au nord.",
+        ],
+        advanced: [
+          "Le récit le moins étonnant reste au sol : un rond emboîté comme du bois, et une pierre couchée venue de bien plus loin que les autres.",
+        ],
       },
       {
         title: LAYER_TITLES[3],
-        common: ["Le résidu est ce que le relevé de liste tient déjà. Cette fiche n’invente pas de masse."],
-        advanced: ["Fiche d’attente. La couche 4 garde le titre verrouillé. Pas d’accroche de pion inventée."],
+        common: [
+          "On nous dit des druides, et des pierres du coin. Une pierre au sol a voyagé environ sept cents kilomètres.",
+        ],
+        advanced: [
+          "Le résidu est ce trajet. Cette fiche n’invente pas de masse.",
+        ],
       },
     ],
-    notes: ['Pin UNESCO : 51.179, −1.825.', 'Photo : Wikimedia Commons.'],
+    notes: ["Pion UNESCO : 51.179, −1.825.", "Photo : Wikimedia Commons."],
   },
   "us-02": {
-    title: 'Chaco',
-    listBlurb: LIST_BLURB['us-02'],
-    cardHook: 'Chaco',
-    cardDate: 'Ancestral Pueblo',
-    place: 'Chaco, Nouveau-Mexique',
-    lede: LIST_BLURB['us-02'],
-    imageAlt: 'Pueblo Bonito, Chaco Canyon, Nouveau-Mexique',
-    imageCaption: 'Pueblo Bonito, Chaco. Wikimedia Commons.',
+    title: "Chaco",
+    listBlurb: LIST_BLURB["us-02"],
+    cardHook: "Deux cent mille arbres portés à pied",
+    cardDate: "Pueblo ancestral",
+    place: "Chaco, Nouveau-Mexique",
+    lede: "Une ville de pierre dans un canyon sec. Les poutres du toit sont des arbres qui n’y poussent pas — on les a portés depuis des montagnes lointaines.",
+    imageAlt: "Pueblo Bonito, Chaco Canyon, Nouveau-Mexique",
+    imageCaption: "Pueblo Bonito, Chaco. Wikimedia Commons.",
     layers: [
       {
         title: LAYER_TITLES[0],
-        common: ['Une ville de pierre dans un canyon sec. Les poutres du toit sont des arbres qui n’y poussent pas — on les a portés depuis des montagnes lointaines.'],
-        advanced: ['OSM Pueblo Bonito : 36.06066, −107.96160.'],
+        common: [
+          "Une ville de pierre dans un canyon sec. Les poutres du toit sont des arbres qui n’y poussent pas — on les a portés depuis des montagnes lointaines.",
+        ],
+        advanced: ["OSM Pueblo Bonito : 36.06066, −107.96160."],
       },
       {
         title: LAYER_TITLES[1],
-        common: ["La fiche retient la période publiée. Elle n’invente pas une autre date de pose."],
-        advanced: ["Le dossier ne serre pas l’année au-delà du fichier publié."],
+        common: ["Pueblo ancestral. Le dossier retient cette période."],
+        advanced: [
+          "Le dossier ne serre pas l’année au-delà du Pueblo ancestral publié.",
+        ],
       },
       {
         title: LAYER_TITLES[2],
-        common: ['Une ville de pierre dans un canyon sec. Les poutres du toit sont des arbres qui n’y poussent pas — on les a portés depuis des montagnes lointaines.'],
-        advanced: ["Le récit le moins étonnant reste au sol : ce qui a été bâti, et ce qui ne l’a pas été."],
+        common: [
+          "Deux cent mille arbres portés à pied jusqu’à un canyon sec. Ça ne pousse pas ici. Les poutres viennent de montagnes lointaines.",
+        ],
+        advanced: [
+          "Le récit le moins étonnant reste au sol : des arbres portés à pied depuis des montagnes, pour des poutres de toit.",
+        ],
       },
       {
         title: LAYER_TITLES[3],
-        common: ["Le résidu est ce que le relevé de liste tient déjà. Cette fiche n’invente pas de masse."],
-        advanced: ["Fiche d’attente. La couche 4 garde le titre verrouillé. Pas d’accroche de pion inventée."],
+        common: [
+          "On nous dit des poutres impossibles. Une poutre sèche pèse comme une ou deux personnes.",
+        ],
+        advanced: [
+          "Le résidu est le nombre : deux cent mille arbres qui ne poussent pas ici. Cette fiche n’invente pas d’autre masse.",
+        ],
       },
     ],
-    notes: ['Pin OSM Pueblo Bonito : 36.06066, −107.96160.', 'Photo : Wikimedia Commons.'],
+    notes: [
+      "Pion OSM Pueblo Bonito : 36.06066, −107.96160.",
+      "Photo : Wikimedia Commons.",
+    ],
   },
   "igbo-ukwu": {
-    title: 'Igbo-Ukwu',
-    listBlurb: LIST_BLURB['igbo-ukwu'],
-    cardHook: 'Igbo-Ukwu',
-    cardDate: 'Igbo-Ukwu',
-    place: 'Igbo-Ukwu, Nigeria',
-    lede: LIST_BLURB['igbo-ukwu'],
-    imageAlt: 'Bronze coulé d’Igbo-Ukwu',
-    imageCaption: 'Bronze d’Igbo-Ukwu. Wikimedia Commons.',
+    title: "Igbo-Ukwu",
+    listBlurb: LIST_BLURB["igbo-ukwu"],
+    cardHook: "Des insectes de bronze, coulés un par un",
+    cardDate: "Date absente du relevé",
+    place: "Igbo-Ukwu, Nigeria",
+    lede: "Ils ont coulé du bronze en forme de tout petits insectes, un par un. Le métal brille encore.",
+    imageAlt: "Bronze coulé d’Igbo-Ukwu",
+    imageCaption: "Bronze d’Igbo-Ukwu. Wikimedia Commons.",
     layers: [
       {
         title: LAYER_TITLES[0],
-        common: ['Ils ont coulé du bronze en forme de tout petits insectes, un par un. Le métal brille encore.'],
-        advanced: ['Coordonnées : 6.017, 7.017.'],
+        common: [
+          "Ils ont coulé du bronze en forme de tout petits insectes, un par un. Le métal brille encore.",
+        ],
+        advanced: ["Coordonnées : 6.017, 7.017."],
       },
       {
         title: LAYER_TITLES[1],
-        common: ["La fiche retient la période publiée. Elle n’invente pas une autre date de pose."],
-        advanced: ["Le dossier ne serre pas l’année au-delà du fichier publié."],
+        common: [
+          "On nous dit que ce savoir-là commence plus tard, dans d’autres royaumes.",
+        ],
+        advanced: [
+          "Plus tard, dans d’autres royaumes : c’est le récit. Le relevé ne donne pas d’année.",
+        ],
       },
       {
         title: LAYER_TITLES[2],
-        common: ['Ils ont coulé du bronze en forme de tout petits insectes, un par un. Le métal brille encore.'],
-        advanced: ["Le récit le moins étonnant reste au sol : ce qui a été bâti, et ce qui ne l’a pas été."],
+        common: [
+          "Ils ont coulé du bronze en forme de tout petits insectes, un par un. Le métal brille encore.",
+        ],
+        advanced: [
+          "Le récit le moins étonnant reste au sol : des insectes coulés un par un, qui brillent encore.",
+        ],
       },
       {
         title: LAYER_TITLES[3],
-        common: ["Le résidu est ce que le relevé de liste tient déjà. Cette fiche n’invente pas de masse."],
-        advanced: ["Fiche d’attente. La couche 4 garde le titre verrouillé. Pas d’accroche de pion inventée."],
+        common: [
+          "On nous dit que ce savoir-là commence plus tard. Les insectes sont là, coulés un par un, et ils brillent encore.",
+        ],
+        advanced: [
+          "Le résidu est ce bronze. Cette fiche n’invente pas de masse.",
+        ],
       },
     ],
-    notes: ['Pin : 6.017, 7.017.', 'Photo : Wikimedia Commons.'],
+    notes: ["Pion : 6.017, 7.017.", "Photo : Wikimedia Commons."],
   },
   "tichitt-walata": {
-    title: 'Tichitt–Oualata',
-    listBlurb: LIST_BLURB['tichitt-walata'],
-    cardHook: 'Tichitt–Oualata',
-    cardDate: 'Tichitt',
-    place: 'Tichitt, Mauritanie',
-    lede: LIST_BLURB['tichitt-walata'],
-    imageAlt: 'Village de pierre sèche du Dhar Tichitt–Oualata',
-    imageCaption: 'Dhar Tichitt–Oualata. Wikimedia Commons.',
+    title: "Tichitt–Oualata",
+    listBlurb: LIST_BLURB["tichitt-walata"],
+    cardHook: "Déjà là deux mille ans avant les caravanes",
+    cardDate: "Deux mille ans avant les caravanes",
+    place: "Tichitt, Mauritanie",
+    lede: "Une ville de pierre sur la falaise, des centaines de pièces. Elle était déjà là, longtemps avant les caravanes du désert.",
+    imageAlt: "Village de pierre sèche du Dhar Tichitt–Oualata",
+    imageCaption: "Dhar Tichitt–Oualata. Wikimedia Commons.",
     layers: [
       {
         title: LAYER_TITLES[0],
-        common: ['Une ville de pierre sur la falaise, des centaines de pièces. Elle était déjà là, longtemps avant les caravanes du désert.'],
-        advanced: ['Wikipedia / UNESCO 750 : 18.44167, −9.49167.'],
+        common: [
+          "Une ville de pierre sur la falaise, des centaines de pièces. Elle était déjà là, longtemps avant les caravanes du désert.",
+        ],
+        advanced: ["Wikipedia / UNESCO 750 : 18.44167, −9.49167."],
       },
       {
         title: LAYER_TITLES[1],
-        common: ["La fiche retient la période publiée. Elle n’invente pas une autre date de pose."],
-        advanced: ["Le dossier ne serre pas l’année au-delà du fichier publié."],
+        common: [
+          "On nous dit les caravanes du Moyen Âge. Elle était déjà là deux mille ans avant.",
+        ],
+        advanced: [
+          "Le relevé tient cet écart de deux mille ans. Il ne pose pas d’année plus serrée.",
+        ],
       },
       {
         title: LAYER_TITLES[2],
-        common: ['Une ville de pierre sur la falaise, des centaines de pièces. Elle était déjà là, longtemps avant les caravanes du désert.'],
-        advanced: ["Le récit le moins étonnant reste au sol : ce qui a été bâti, et ce qui ne l’a pas été."],
+        common: [
+          "Une ville de pierre sur la falaise, des centaines de maisons, des centaines de pièces.",
+        ],
+        advanced: [
+          "Le récit le moins étonnant reste au sol : de la pierre sur la falaise, déjà là longtemps avant les caravanes du désert.",
+        ],
       },
       {
         title: LAYER_TITLES[3],
-        common: ["Le résidu est ce que le relevé de liste tient déjà. Cette fiche n’invente pas de masse."],
-        advanced: ["Fiche d’attente. La couche 4 garde le titre verrouillé. Pas d’accroche de pion inventée."],
+        common: [
+          "On nous dit les caravanes du Moyen Âge. La ville était déjà là deux mille ans avant.",
+        ],
+        advanced: [
+          "Le résidu est cet écart. Cette fiche n’invente pas de masse.",
+        ],
       },
     ],
-    notes: ['Pin Wikipedia Tichitt UNESCO 750 : 18.44167, −9.49167.', 'Photo : Wikimedia Commons.'],
+    notes: [
+      "Pion Wikipedia Tichitt UNESCO 750 : 18.44167, −9.49167.",
+      "Photo : Wikimedia Commons.",
+    ],
   },
   "jerwan-aqueduct": {
-    title: 'Jerwan',
-    listBlurb: LIST_BLURB['jerwan-aqueduct'],
-    cardHook: 'Jerwan',
-    cardDate: 'Jerwan',
-    place: 'Jerwan, Irak',
-    lede: LIST_BLURB['jerwan-aqueduct'],
-    imageAlt: 'L’aqueduc de pierre à Jerwan',
-    imageCaption: 'Aqueduc de Jerwan. Wikimedia Commons.',
+    title: "Jerwan",
+    listBlurb: LIST_BLURB["jerwan-aqueduct"],
+    cardHook: "Presque trois terrains de foot, cinq siècles trop tôt",
+    cardDate: "Cinq siècles trop tôt",
+    place: "Jerwan, Irak",
+    lede: "Une longue route de pierre rien que pour l’eau, posée sur des arches. Les gens passaient en dessous. L’eau passait au-dessus.",
+    imageAlt: "L’aqueduc de pierre à Jerwan",
+    imageCaption: "Aqueduc de Jerwan. Wikimedia Commons.",
     layers: [
       {
         title: LAYER_TITLES[0],
-        common: ['Une longue route de pierre rien que pour l’eau, posée sur des arches. Les gens passaient en dessous. L’eau passait au-dessus.'],
-        advanced: ['Coordonnées : 36.66972, 43.39361.'],
+        common: [
+          "Une longue route de pierre rien que pour l’eau, posée sur des arches. Les gens passaient en dessous. L’eau passait au-dessus.",
+        ],
+        advanced: ["Coordonnées : 36.66972, 43.39361."],
       },
       {
         title: LAYER_TITLES[1],
-        common: ["La fiche retient la période publiée. Elle n’invente pas une autre date de pose."],
-        advanced: ["Le dossier ne serre pas l’année au-delà du fichier publié."],
+        common: [
+          "On nous dit que les Romains ont inventé ça. C’était déjà debout cinq siècles trop tôt.",
+        ],
+        advanced: [
+          "Cinq siècles trop tôt : c’est l’écart du relevé. Pas d’année plus serrée.",
+        ],
       },
       {
         title: LAYER_TITLES[2],
-        common: ['Une longue route de pierre rien que pour l’eau, posée sur des arches. Les gens passaient en dessous. L’eau passait au-dessus.'],
-        advanced: ["Le récit le moins étonnant reste au sol : ce qui a été bâti, et ce qui ne l’a pas été."],
+        common: [
+          "Une route de pierre pour l’eau, presque trois terrains de foot de long, posée sur des arches. Les gens passaient en dessous. L’eau passait au-dessus.",
+        ],
+        advanced: [
+          "Le récit le moins étonnant reste au sol : une route d’eau sur arches, déjà debout.",
+        ],
       },
       {
         title: LAYER_TITLES[3],
-        common: ["Le résidu est ce que le relevé de liste tient déjà. Cette fiche n’invente pas de masse."],
-        advanced: ["Fiche d’attente. La couche 4 garde le titre verrouillé. Pas d’accroche de pion inventée."],
+        common: [
+          "On nous dit que les Romains ont inventé ça. L’ouvrage était déjà debout cinq siècles trop tôt.",
+        ],
+        advanced: [
+          "Le résidu est l’écart de cinq siècles, et la longueur. Cette fiche n’invente pas de masse.",
+        ],
       },
     ],
-    notes: ['Pin : 36.66972, 43.39361.', 'Photo : Wikimedia Commons.'],
+    notes: ["Pion : 36.66972, 43.39361.", "Photo : Wikimedia Commons."],
   },
   "aguada-fenix": {
-    title: 'Aguada Fénix',
-    listBlurb: LIST_BLURB['aguada-fenix'],
-    cardHook: 'Aguada Fénix',
-    cardDate: 'Aguada Fénix',
-    place: 'Tabasco, Mexique',
-    lede: LIST_BLURB['aguada-fenix'],
-    imageAlt: 'La plateforme de terre d’Aguada Fénix, Tabasco',
-    imageCaption: 'Aguada Fénix. Wikimedia Commons.',
+    title: "Aguada Fénix",
+    listBlurb: LIST_BLURB["aguada-fenix"],
+    cardHook: "Plus longue que quatorze terrains de foot",
+    cardDate: "Date absente du relevé",
+    place: "Tabasco, Mexique",
+    lede: "Ils ont bâti une immense plateforme de terre, plus longue qu’une ville. Pas de pyramide de roi dessus. Juste la plateforme.",
+    imageAlt: "La plateforme de terre d’Aguada Fénix, Tabasco",
+    imageCaption: "Aguada Fénix. Wikimedia Commons.",
     layers: [
       {
         title: LAYER_TITLES[0],
-        common: ['Ils ont bâti une immense plateforme de terre, plus longue qu’une ville. Pas de pyramide de roi dessus. Juste la plateforme.'],
-        advanced: ['Coordonnées : 17.800, −91.150.'],
+        common: [
+          "Ils ont bâti une immense plateforme de terre, plus longue qu’une ville. Pas de pyramide de roi dessus. Juste la plateforme.",
+        ],
+        advanced: ["Coordonnées : 17.800, −91.150."],
       },
       {
         title: LAYER_TITLES[1],
-        common: ["La fiche retient la période publiée. Elle n’invente pas une autre date de pose."],
-        advanced: ["Le dossier ne serre pas l’année au-delà du fichier publié."],
+        common: ["On nous dit : d’abord les villages, ensuite les rois."],
+        advanced: [
+          "Le relevé ne donne pas d’année. Il dit l’ordre qu’on nous raconte, pas une date de pose.",
+        ],
       },
       {
         title: LAYER_TITLES[2],
-        common: ['Ils ont bâti une immense plateforme de terre, plus longue qu’une ville. Pas de pyramide de roi dessus. Juste la plateforme.'],
-        advanced: ["Le récit le moins étonnant reste au sol : ce qui a été bâti, et ce qui ne l’a pas été."],
+        common: [
+          "Une table de terre plus longue que quatorze terrains de foot, plus longue qu’une ville. Pas de pyramide de roi dessus. Juste la plateforme.",
+        ],
+        advanced: [
+          "Le récit le moins étonnant reste au sol : une plateforme de terre, sans pyramide de roi.",
+        ],
       },
       {
         title: LAYER_TITLES[3],
-        common: ["Le résidu est ce que le relevé de liste tient déjà. Cette fiche n’invente pas de masse."],
-        advanced: ["Fiche d’attente. La couche 4 garde le titre verrouillé. Pas d’accroche de pion inventée."],
+        common: [
+          "Pas de pyramide de roi. On nous dit : d’abord les villages, ensuite les rois.",
+        ],
+        advanced: [
+          "Le résidu est cette table, plus longue que quatorze terrains de foot, sans pyramide. Cette fiche n’invente pas de masse.",
+        ],
       },
     ],
-    notes: ['Pin : 17.800, −91.150.', 'Photo : Wikimedia Commons.'],
+    notes: ["Pion : 17.800, −91.150.", "Photo : Wikimedia Commons."],
   },
   "us-08": {
-    title: 'Jaketown',
-    listBlurb: LIST_BLURB['us-08'],
-    cardHook: 'Jaketown',
-    cardDate: 'Jaketown',
-    place: 'Jaketown, Mississippi',
-    lede: LIST_BLURB['us-08'],
-    imageAlt: 'Le site de Jaketown, Mississippi',
-    imageCaption: 'Jaketown. Wikimedia Commons.',
+    title: "Jaketown",
+    listBlurb: LIST_BLURB["us-08"],
+    cardHook: "Un siècle avant, et c’est l’inverse",
+    cardDate: "Un siècle avant les fameuses collines d’à côté",
+    place: "Jaketown, Mississippi",
+    lede: "Ils ont entassé des collines de terre ici d’abord. Plus tard, plus loin, ils en ont fait de plus grandes.",
+    imageAlt: "Le site de Jaketown, Mississippi",
+    imageCaption: "Jaketown. Wikimedia Commons.",
     layers: [
       {
         title: LAYER_TITLES[0],
-        common: ['Ils ont entassé des collines de terre ici d’abord. Plus tard, plus loin, ils en ont fait de plus grandes.'],
-        advanced: ['Coordonnées : 33.237095, −90.487026.'],
+        common: [
+          "Ils ont entassé des collines de terre ici d’abord. Plus tard, plus loin, ils en ont fait de plus grandes.",
+        ],
+        advanced: ["Coordonnées : 33.237095, −90.487026."],
       },
       {
         title: LAYER_TITLES[1],
-        common: ["La fiche retient la période publiée. Elle n’invente pas une autre date de pose."],
-        advanced: ["Le dossier ne serre pas l’année au-delà du fichier publié."],
+        common: [
+          "Des collines de terre ici, un siècle avant les fameuses collines d’à côté.",
+        ],
+        advanced: [
+          "Plus tard, plus loin, ils en ont fait de plus grandes. Un siècle avant : c’est l’écart que le relevé tient.",
+        ],
       },
       {
         title: LAYER_TITLES[2],
-        common: ['Ils ont entassé des collines de terre ici d’abord. Plus tard, plus loin, ils en ont fait de plus grandes.'],
-        advanced: ["Le récit le moins étonnant reste au sol : ce qui a été bâti, et ce qui ne l’a pas été."],
+        common: ["Ils ont entassé des collines de terre ici d’abord."],
+        advanced: [
+          "Le récit le moins étonnant reste au sol : des collines de terre levées ici, avant d’autres, plus grandes, plus loin.",
+        ],
       },
       {
         title: LAYER_TITLES[3],
-        common: ["Le résidu est ce que le relevé de liste tient déjà. Cette fiche n’invente pas de masse."],
-        advanced: ["Fiche d’attente. La couche 4 garde le titre verrouillé. Pas d’accroche de pion inventée."],
+        common: ["On nous dit que c’est une copie. C’est l’inverse."],
+        advanced: [
+          "Le résidu est l’ordre : ici d’abord, un siècle avant. Cette fiche n’invente pas de masse.",
+        ],
       },
     ],
-    notes: ['Pin : 33.237095, −90.487026.', 'Photo : Wikimedia Commons.'],
+    notes: ["Pion : 33.237095, −90.487026.", "Photo : Wikimedia Commons."],
   },
   "nabta-playa": {
-    title: 'Nabta Playa',
-    listBlurb: LIST_BLURB['nabta-playa'],
-    cardHook: 'Nabta Playa',
-    cardDate: 'Nabta Playa',
-    place: 'Nabta Playa, Égypte',
-    lede: LIST_BLURB['nabta-playa'],
-    imageAlt: 'Cercle de pierre reconstitué de Nabta Playa',
-    imageCaption: 'Cercle de Nabta Playa (reconstitution à Assouan). Wikimedia Commons.',
+    title: "Nabta Playa",
+    listBlurb: LIST_BLURB["nabta-playa"],
+    cardHook: "Trop petit pour viser le ciel",
+    cardDate: "Date absente du relevé",
+    place: "Nabta Playa, Égypte",
+    lede: "Un rond de pierres dans le désert, plus petit qu’une pièce. Ce n’est pas une grande machine du ciel. C’est un petit cercle.",
+    imageAlt: "Cercle de pierre reconstitué de Nabta Playa",
+    imageCaption:
+      "Cercle de Nabta Playa (reconstitution à Assouan). Wikimedia Commons.",
     layers: [
       {
         title: LAYER_TITLES[0],
-        common: ['Un rond de pierres dans le désert, plus petit qu’une pièce. Ce n’est pas une grande machine du ciel. C’est un petit cercle.'],
-        advanced: ['Coordonnées : 22.507967, 30.725600.'],
+        common: [
+          "Un rond de pierres dans le désert, plus petit qu’une pièce. Ce n’est pas une grande machine du ciel. C’est un petit cercle.",
+        ],
+        advanced: ["Coordonnées : 22.507967, 30.725600."],
       },
       {
         title: LAYER_TITLES[1],
-        common: ["La fiche retient la période publiée. Elle n’invente pas une autre date de pose."],
-        advanced: ["Le dossier ne serre pas l’année au-delà du fichier publié."],
+        common: ["On nous dit le plus vieil observatoire du monde."],
+        advanced: [
+          "« Le plus vieil » est le récit. Le relevé ne donne pas d’année.",
+        ],
       },
       {
         title: LAYER_TITLES[2],
-        common: ['Un rond de pierres dans le désert, plus petit qu’une pièce. Ce n’est pas une grande machine du ciel. C’est un petit cercle.'],
-        advanced: ["Le récit le moins étonnant reste au sol : ce qui a été bâti, et ce qui ne l’a pas été."],
+        common: [
+          "Un rond de pierres dans le désert, plus petit qu’une chambre. Ce n’est pas une grande machine du ciel. C’est un petit cercle.",
+        ],
+        advanced: [
+          "Le récit le moins étonnant reste au sol : un petit cercle, trop petit pour viser le ciel.",
+        ],
       },
       {
         title: LAYER_TITLES[3],
-        common: ["Le résidu est ce que le relevé de liste tient déjà. Cette fiche n’invente pas de masse."],
-        advanced: ["Fiche d’attente. La couche 4 garde le titre verrouillé. Pas d’accroche de pion inventée."],
+        common: [
+          "On nous dit le plus vieil observatoire du monde. Il est trop petit pour viser le ciel.",
+        ],
+        advanced: [
+          "Le résidu est la taille. Cette fiche n’invente pas de masse.",
+        ],
       },
     ],
-    notes: ['Pin : 22.507967, 30.725600.', 'Photo : Wikimedia Commons.'],
+    notes: ["Pion : 22.507967, 30.725600.", "Photo : Wikimedia Commons."],
   },
   "ca-07": {
-    title: 'L’Anse Amour',
-    listBlurb: LIST_BLURB['ca-07'],
-    cardHook: 'L’Anse Amour',
-    cardDate: 'Archaïque',
-    place: 'Labrador, Canada',
-    lede: LIST_BLURB['ca-07'],
-    imageAlt: 'Tertre funéraire de L’Anse Amour, Labrador',
-    imageCaption: 'L’Anse Amour. Wikimedia Commons.',
+    title: "L’Anse Amour",
+    listBlurb: LIST_BLURB["ca-07"],
+    cardHook: "Plus de sept mille ans, dans une caisse de pierre",
+    cardDate: "Archaïque, plus de sept mille ans",
+    place: "Labrador, Canada",
+    lede: "Ils ont fait une petite colline de terre pour quelqu’un de jeune, et l’ont déposé avec soin dans une caisse de pierre. C’est la plus ancienne tombe de ce genre que l’on connaisse au nord.",
+    imageAlt: "Tertre funéraire de L’Anse Amour, Labrador",
+    imageCaption: "L’Anse Amour. Wikimedia Commons.",
     layers: [
       {
         title: LAYER_TITLES[0],
-        common: ['Ils ont fait une petite colline de terre pour quelqu’un de jeune, et l’ont déposé avec soin dans une caisse de pierre. C’est la plus ancienne tombe de ce genre que l’on connaisse au nord.'],
-        advanced: ['Coordonnées NHS : 51.480403, −56.868388.'],
+        common: [
+          "Ils ont fait une petite colline de terre pour quelqu’un de jeune, et l’ont déposé avec soin dans une caisse de pierre. C’est la plus ancienne tombe de ce genre que l’on connaisse au nord.",
+        ],
+        advanced: ["Coordonnées NHS : 51.480403, −56.868388."],
       },
       {
         title: LAYER_TITLES[1],
-        common: ["La fiche retient la période publiée. Elle n’invente pas une autre date de pose."],
-        advanced: ["Le dossier ne serre pas l’année au-delà du fichier publié."],
+        common: [
+          "Plus de sept mille ans. Archaïque. On nous dit que les monuments commencent beaucoup plus tard.",
+        ],
+        advanced: [
+          "Le relevé tient « plus de sept mille ans » et l’Archaïque. Il ne serre pas l’année davantage.",
+        ],
       },
       {
         title: LAYER_TITLES[2],
-        common: ['Ils ont fait une petite colline de terre pour quelqu’un de jeune, et l’ont déposé avec soin dans une caisse de pierre. C’est la plus ancienne tombe de ce genre que l’on connaisse au nord.'],
-        advanced: ["Le récit le moins étonnant reste au sol : ce qui a été bâti, et ce qui ne l’a pas été."],
+        common: [
+          "Une petite colline de terre pour quelqu’un de jeune, déposé avec soin dans une caisse de pierre.",
+        ],
+        advanced: [
+          "Le récit le moins étonnant reste au sol : un tertre et une caisse de pierre, faits avec soin.",
+        ],
       },
       {
         title: LAYER_TITLES[3],
-        common: ["Le résidu est ce que le relevé de liste tient déjà. Cette fiche n’invente pas de masse."],
-        advanced: ["Fiche d’attente. La couche 4 garde le titre verrouillé. Pas d’accroche de pion inventée."],
+        common: [
+          "Plus de sept mille ans. On nous dit que les monuments commencent beaucoup plus tard. C’est la plus ancienne tombe de ce genre que l’on connaisse au nord.",
+        ],
+        advanced: [
+          "Le résidu est cet âge. Cette fiche n’invente pas de masse.",
+        ],
       },
     ],
-    notes: ['Pin NHS : 51.480403, −56.868388.', 'Photo : Wikimedia Commons.'],
+    notes: ["Pion NHS : 51.480403, −56.868388.", "Photo : Wikimedia Commons."],
   },
   "ca-12": {
-    title: 'SG̱ang Gwaay',
-    listBlurb: LIST_BLURB['ca-12'],
-    cardHook: 'SG̱ang Gwaay',
-    cardDate: 'Haida',
-    place: 'Haida Gwaii, Canada',
-    lede: LIST_BLURB['ca-12'],
-    imageAlt: 'Poteaux encore debout à SG̱ang Gwaay',
-    imageCaption: 'SG̱ang Gwaay. Wikimedia Commons.',
+    title: "SG̱ang Gwaay",
+    listBlurb: LIST_BLURB["ca-12"],
+    cardHook: "Dix maisons, trente-deux poteaux encore debout",
+    cardDate: "Haida",
+    place: "Haida Gwaii, Canada",
+    lede: "Un village de bois sur une île. Dix maisons, et trente-deux grands poteaux — encore debout dans le vent.",
+    imageAlt: "Poteaux funéraires encore debout à SG̱ang Gwaay",
+    imageCaption: "SG̱ang Gwaay. Wikimedia Commons.",
     layers: [
       {
         title: LAYER_TITLES[0],
-        common: ['Un village de bois sur une île. Dix maisons, et trente-deux grands poteaux — encore debout dans le vent.'],
-        advanced: ['Coordonnées BCGN : 52.09889, −131.21667.'],
+        common: [
+          "Un village de bois sur une île. Dix maisons, et trente-deux grands poteaux — encore debout dans le vent.",
+        ],
+        advanced: ["Coordonnées BCGN : 52.09889, −131.21667."],
       },
       {
         title: LAYER_TITLES[1],
-        common: ["La fiche retient la période publiée. Elle n’invente pas une autre date de pose."],
-        advanced: ["Le dossier ne serre pas l’année au-delà du fichier publié."],
+        common: [
+          "Haida. On nous dit que le bois ne dure pas. Ils sont encore là.",
+        ],
+        advanced: [
+          "Le relevé ne donne pas d’année. Il retient Haida, et des poteaux encore debout dans le vent.",
+        ],
       },
       {
         title: LAYER_TITLES[2],
-        common: ['Un village de bois sur une île. Dix maisons, et trente-deux grands poteaux — encore debout dans le vent.'],
-        advanced: ["Le récit le moins étonnant reste au sol : ce qui a été bâti, et ce qui ne l’a pas été."],
+        common: [
+          "Un village de bois sur une île : dix maisons, trente-deux poteaux encore debout dans le vent.",
+        ],
+        advanced: [
+          "Le récit le moins étonnant reste au sol : du bois encore debout, maisons et poteaux.",
+        ],
       },
       {
         title: LAYER_TITLES[3],
-        common: ["Le résidu est ce que le relevé de liste tient déjà. Cette fiche n’invente pas de masse."],
-        advanced: ["Fiche d’attente. La couche 4 garde le titre verrouillé. Pas d’accroche de pion inventée."],
+        common: [
+          "On nous dit que le bois ne dure pas. Dix maisons et trente-deux poteaux sont encore là.",
+        ],
+        advanced: [
+          "Le résidu est ce bois encore debout. Cette fiche n’invente pas de masse.",
+        ],
       },
     ],
-    notes: ['Pin BCGN : 52.09889, −131.21667.', 'Photo : Wikimedia Commons.'],
+    notes: ["Pion BCGN : 52.09889, −131.21667.", "Photo : Wikimedia Commons."],
   },
 };
 

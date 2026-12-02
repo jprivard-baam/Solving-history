@@ -55,14 +55,17 @@ if (!atlasMap.includes("latLngToContainerPoint") || !atlasMap.includes("createPo
 if (!atlasMap.includes("atlas-summary-lede") || !atlasMap.includes("openLabel")) {
   errors.push("Laid card must be the summary teaser, not a title+link stub");
 }
-if (!atlasMap.includes("/mark-pin.svg") || !atlasMap.includes("iconAnchor: [16, 12]")) {
-  errors.push("Atlas pins must use mark-pin.svg with iconAnchor [16, 12]");
+if (!atlasMap.includes("iconAnchor: [16, 16]") || !atlasMap.includes("<circle")) {
+  errors.push("Atlas pins must be the gold circumpunct with iconAnchor [16, 16]");
 }
-if (atlasMap.includes("iconAnchor: [16, 16]")) {
-  errors.push("Pin anchor must be the bar middle [16, 12], not [16, 16]");
+if (atlasMap.includes("iconAnchor: [16, 12]")) {
+  errors.push("Pin anchor must be the circumpunct centre [16, 16], not [16, 12]");
 }
-if (atlasMap.includes("CircleMarker") || atlasMap.includes("teardrop") || atlasMap.includes("circumpunct")) {
-  errors.push("Atlas pins must not be CircleMarker, teardrop, or circumpunct");
+if (atlasMap.includes("CircleMarker") || atlasMap.includes("teardrop")) {
+  errors.push("Atlas pins must not be CircleMarker or teardrop");
+}
+if (!atlasMap.includes("circumpunct")) {
+  errors.push("Atlas pin comment must name the circumpunct");
 }
 
 const header = readFileSync(join(root, "components/SiteHeader.tsx"), "utf8");
@@ -84,13 +87,15 @@ if (header.includes("bg-paper/85") || header.includes("backdrop-blur")) {
 
 const pinSvg = readFileSync(join(root, "public/mark-pin.svg"), "utf8");
 if (
-  !pinSvg.includes('d="M8 12 H24 M16 12 L10.5 23 M16 12 L21.5 23"') ||
-  !pinSvg.includes("#c9a44a")
+  !pinSvg.includes("<circle") ||
+  !pinSvg.includes("circumpunct") ||
+  !pinSvg.includes("#c9a44a") ||
+  !pinSvg.includes("[16,16]")
 ) {
-  errors.push("mark-pin.svg must be the locked encoche glyph");
+  errors.push("mark-pin.svg must be the gold circumpunct anchored at [16,16]");
 }
-if (pinSvg.includes("<circle") || pinSvg.includes("circumpunct")) {
-  errors.push("Circumpunct must stay off the map pin");
+if (pinSvg.includes('d="M8 12 H24')) {
+  errors.push("Encoche glyph must stay off the map pin");
 }
 
 const nextConfig = readFileSync(join(root, "next.config.ts"), "utf8");
@@ -125,8 +130,11 @@ if (
 ) {
   errors.push("Atlas list must virtualize so only a window of rows mount");
 }
-if (!atlasWorkspace.includes("kicker") || !atlasWorkspace.includes("{kicker}")) {
-  errors.push("Atlas kicker must be rendered");
+if (atlasWorkspace.includes("{kicker}")) {
+  errors.push("Atlas bandeau must not render the kicker");
+}
+if (!atlasWorkspace.includes("kicker")) {
+  errors.push("Atlas kicker prop must stay wired even though the bandeau does not render it");
 }
 if (!atlasWorkspace.includes("selectFromList") || !atlasWorkspace.includes("setFlashId")) {
   errors.push("List click must zoom and flash, without opening the pin card");
@@ -183,52 +191,52 @@ for (const hook of remappedHooks.fr) {
 
 const listBlurbs = {
   en: {
-    baalbek: "The wall is three stones. Just three.",
-    "us-01": "A hill of earth raised in ninety days.",
-    "us-06": "A castle of earth.",
-    "gobekli-tepe": "Giant T-stones standing in a circle.",
-    "us-07": "Eleven hills of earth, drawn in a ring.",
-    "antikythera-mechanism": "A bronze clock pulled from the sea",
-    "khufu-great-pyramid": "A mountain of stone, built as a tomb.",
-    "aswan-unfinished-obelisk": "A giant needle of stone, still stuck in the mountain.",
-    "serapeum-saqqara": "Twenty-four huge stone boxes wait in the dark.",
-    pumapunku: "Stone cut into the letter H, ready to lock.",
-    kalasasaya: "A whole doorway from a single stone",
-    sacsayhuaman: "The wall zigzags like lightning.",
-    stonehenge: "A ring of giants, fitted like wood.",
-    "us-02": "A stone city in a dry canyon.",
-    "igbo-ukwu": "Tiny bronze insects",
-    "tichitt-walata": "A whole stone town on the cliff",
-    "jerwan-aqueduct": "A stone road in the air, just for water.",
-    "aguada-fenix": "A platform of earth longer than a town.",
-    "us-08": "Hills of earth rising from the flat land.",
-    "nabta-playa": "a ring of stones smaller than a room",
-    "ca-07": "The oldest grave of its kind in the north.",
-    "ca-12": "ten houses, thirty-two tall poles",
+    baalbek: "Three stones in the wall, each about as heavy as twenty full trucks. We’re told period cranes set them. Those cranes lifted about as much as one elephant.",
+    "us-01": "A hill of earth as tall as a seven-storey building, raised in ninety days. We’re told it took five centuries.",
+    "us-06": "A hill of earth as tall as a ten-storey building, made in less than twenty years. We’re told fourteen stages, over centuries.",
+    "gobekli-tepe": "T-stones about as tall as a giraffe, raised by people who still hunted. We’re told: fields first, then monuments.",
+    "us-07": "Eleven hills of earth in a ring, made by hunters. We’re told big hills come after the fields.",
+    "antikythera-mechanism": "A bronze machine with about thirty wheels, like a clock, pulled from the sea. We have only this one. We’re told the Greeks had ideas, not machines.",
+    "khufu-great-pyramid": "Granite as heavy as a truck, lifted as high as a fourteen-storey building. We’re told slaves with rocks.",
+    "aswan-unfinished-obelisk": "A stone needle as long as a thirteen-storey building, still stuck in the mountain. We’re told the world’s largest obelisk. It never stood up.",
+    "serapeum-saqqara": "Twenty-four stone boxes under the ground, each about as heavy as a truck. We’re told a much older age. They date from around 550.",
+    pumapunku: "H-blocks, each about the weight of a piano. We’re told hundreds of tonnes, and fifteen thousand years.",
+    kalasasaya: "A whole doorway from one stone, about as heavy as two elephants. We’re told fifteen thousand years. The courtyard you see was rebuilt not that long ago.",
+    sacsayhuaman: "Zigzag walls, stones as heavy as three or four trucks. We’re told volcanic rock hauled from far away. It’s the hill itself.",
+    stonehenge: "A ring of stones fitted like wood. One stone on the ground travelled about seven hundred kilometres. We’re told druids, and local stone.",
+    "us-02": "Two hundred thousand trees carried on foot to a dry canyon. They don’t grow here. We’re told impossible beams: a dry beam weighs about as much as one or two people.",
+    "igbo-ukwu": "Bronze insects, cast one by one, still shining. We’re told that skill starts later, in other kingdoms.",
+    "tichitt-walata": "A stone town on the cliff, hundreds of houses. We’re told medieval caravans. It was already there two thousand years before.",
+    "jerwan-aqueduct": "A stone road for water, almost three football fields long, standing on arches. We’re told the Romans invented that. It was already up five centuries too soon.",
+    "aguada-fenix": "A table of earth longer than fourteen football fields. No king’s pyramid. We’re told: villages first, then kings.",
+    "us-08": "Earth hills here, a century before the famous ones nearby. We’re told this is a copy. It’s the other way around.",
+    "nabta-playa": "A ring of stones smaller than a bedroom, in the desert. We’re told the world’s oldest observatory. It’s too small to aim at the sky.",
+    "ca-07": "A hill of earth for someone young, laid with care in a box of stone. More than seven thousand years old. We’re told monuments start much later.",
+    "ca-12": "A wooden village on an island: ten houses, thirty-two poles still standing in the wind. We’re told wood doesn’t last. They’re still there.",
   },
   fr: {
-    baalbek: "Le mur, c’est trois pierres. Rien que trois.",
-    "us-01": "Une colline de terre dressée en quatre-vingt-dix jours.",
-    "us-06": "Un château de terre.",
-    "gobekli-tepe": "D’immenses pierres en T, debout en cercle.",
-    "us-07": "Onze collines de terre, tracées en rond.",
-    "antikythera-mechanism": "Une horloge de bronze sortie de la mer",
-    "khufu-great-pyramid": "Une montagne de pierre, bâtie pour un tombeau.",
-    "aswan-unfinished-obelisk": "Une immense aiguille de pierre, encore prise dans la montagne.",
-    "serapeum-saqqara": "Vingt-quatre énormes caisses de pierre attendent dans le noir.",
-    pumapunku: "Pierre taillée en H, prête à s’emboîter.",
-    kalasasaya: "Toute une porte dans une seule pierre",
-    sacsayhuaman: "Le mur zigzague comme l’éclair.",
-    stonehenge: "Un rond de géants, emboîtés comme du bois.",
-    "us-02": "Une ville de pierre dans un canyon sec.",
-    "igbo-ukwu": "De tout petits insectes de bronze",
-    "tichitt-walata": "Toute une ville de pierre sur la falaise",
-    "jerwan-aqueduct": "Une route de pierre en l’air, rien que pour l’eau.",
-    "aguada-fenix": "Une plateforme de terre plus longue qu’une ville.",
-    "us-08": "Des collines de terre qui sortent de la plaine.",
-    "nabta-playa": "un rond de pierres plus petit qu’une pièce",
-    "ca-07": "La plus ancienne tombe de ce genre au nord.",
-    "ca-12": "dix maisons, trente-deux grands poteaux",
+    baalbek: "Trois pierres dans le mur, chacune aussi lourde qu’une vingtaine de camions remplis. On nous dit que des grues de l’époque les ont mises là. Ces grues-là levaient à peu près un éléphant.",
+    "us-01": "Une colline de terre haute comme un immeuble de sept étages, levée en quatre-vingt-dix jours. On nous dit que ça a pris cinq siècles.",
+    "us-06": "Une colline de terre haute comme un immeuble de dix étages, faite en moins de vingt ans. On nous dit quatorze étages, pendant des siècles.",
+    "gobekli-tepe": "Des pierres en T hautes comme une girafe, dressées par des gens qui chassaient encore. On nous dit : d’abord les champs, ensuite les monuments.",
+    "us-07": "Onze collines de terre en rond, faites par des chasseurs. On nous dit que les grandes collines viennent après les champs.",
+    "antikythera-mechanism": "Une machine de bronze avec une trentaine de roues, comme une horloge, sortie de la mer. On n’en a qu’une. On nous dit que les Grecs avaient les idées, pas les machines.",
+    "khufu-great-pyramid": "Du granite aussi lourd qu’un camion, hissé à la hauteur d’un immeuble de quatorze étages. On nous raconte des esclaves avec des cailloux.",
+    "aswan-unfinished-obelisk": "Une aiguille de pierre longue comme un immeuble de treize étages, encore collée à la montagne. On nous dit le plus grand obélisque du monde. Elle ne s’est jamais levée.",
+    "serapeum-saqqara": "Vingt-quatre caisses de pierre sous terre, chacune aussi lourde qu’un camion. On nous dit une époque bien plus vieille. Elles datent d’environ cinq cent cinquante.",
+    pumapunku: "Des blocs en H, chacun à peu près le poids d’un piano. On nous dit des centaines de tonnes, et quinze mille ans.",
+    kalasasaya: "Une porte d’une seule pierre, aussi lourde que deux éléphants. On nous dit quinze mille ans. La cour qu’on voit a été remontée il n’y a pas si longtemps.",
+    sacsayhuaman: "Des murs qui zigzaguent, des pierres aussi lourdes que trois ou quatre camions. On nous dit de la pierre volcanique amenée de très loin. C’est la colline elle-même.",
+    stonehenge: "Un rond de pierres emboîtées comme du bois. Une pierre au sol a voyagé environ sept cents kilomètres. On nous dit des druides, et des pierres du coin.",
+    "us-02": "Deux cent mille arbres portés à pied jusqu’à un canyon sec. Ça ne pousse pas ici. On nous dit des poutres impossibles : une poutre sèche pèse comme une ou deux personnes.",
+    "igbo-ukwu": "Des insectes en bronze, coulés un par un, qui brillent encore. On nous dit que ce savoir-là commence plus tard, dans d’autres royaumes.",
+    "tichitt-walata": "Une ville de pierre sur la falaise, des centaines de maisons. On nous dit les caravanes du Moyen Âge. Elle était déjà là deux mille ans avant.",
+    "jerwan-aqueduct": "Une route de pierre pour l’eau, presque trois terrains de foot de long, posée sur des arches. On nous dit que les Romains ont inventé ça. C’était déjà debout cinq siècles trop tôt.",
+    "aguada-fenix": "Une table de terre plus longue que quatorze terrains de foot. Pas de pyramide de roi. On nous dit : d’abord les villages, ensuite les rois.",
+    "us-08": "Des collines de terre ici, un siècle avant celles qu’on met dans les livres. On nous dit que c’est une copie. C’est l’inverse.",
+    "nabta-playa": "Un rond de pierres plus petit qu’une chambre, dans le désert. On nous dit le plus vieil observatoire du monde. Il est trop petit pour viser le ciel.",
+    "ca-07": "Une colline de terre pour quelqu’un de jeune, déposé avec soin dans une caisse de pierre. Plus de sept mille ans. On nous dit que les monuments commencent beaucoup plus tard.",
+    "ca-12": "Un village de bois sur une île : dix maisons, trente-deux poteaux encore debout dans le vent. On pense que le bois disparaît. Ils sont encore là.",
   },
 };
 for (const [id, line] of Object.entries(listBlurbs.en)) {

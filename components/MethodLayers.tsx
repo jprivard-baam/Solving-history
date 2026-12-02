@@ -8,18 +8,20 @@ export function MethodLayers({
   commonLabel,
   advancedLabel,
   kicker,
+  registerLabel,
 }: {
   dossier: DossierCopy;
   commonLabel: string;
   advancedLabel: string;
   kicker: string;
+  registerLabel: string;
 }) {
   const [register, setRegister] = useState<"common" | "advanced">("common");
 
   return (
     <section aria-labelledby="method-on-file" className="mt-14">
       <p className="text-xs uppercase tracking-[0.2em] text-gold-dim">{kicker}</p>
-      <div className="mt-3 flex gap-2" role="tablist" aria-label="Register">
+      <div className="mt-3 flex gap-2" role="tablist" aria-label={registerLabel}>
         <button
           type="button"
           role="tab"

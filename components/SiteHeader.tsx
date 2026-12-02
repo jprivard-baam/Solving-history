@@ -29,7 +29,7 @@ export function SiteHeader({
           <img src="/wordmark.svg" alt="" className="h-[28px] w-auto" />
         </Link>
         <nav
-          aria-label="Primary"
+          aria-label={dict.nav.primary}
           className="flex flex-wrap items-center justify-end gap-x-5 gap-y-1 text-sm tracking-[0.12em] uppercase text-muted"
         >
           {navKeys.map((key) => {

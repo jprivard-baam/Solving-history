@@ -10,6 +10,16 @@ import { getDictionary } from "@/lib/copy/get-dictionary";
 import { dossiers, getDossier } from "@/lib/dossiers";
 import { isLocale, localizedHref } from "@/lib/i18n";
 
+function localizeCredit(locale: string, credit: string) {
+  if (locale !== "fr") {
+    return credit;
+  }
+  return credit.replace(
+    "National Archaeological Museum, Athens",
+    "Musée archéologique national, Athènes",
+  );
+}
+
 export function generateStaticParams() {
   return dossiers.flatMap((d) => [
     { locale: "en", id: d.id },
@@ -93,7 +103,7 @@ export default async function DossierPage({
           />
         </div>
         <figcaption className="mx-auto max-w-6xl px-4 py-3 text-sm text-muted sm:px-6">
-          {copy.imageCaption} · {meta.imageCredit}
+          {copy.imageCaption} · {localizeCredit(locale, meta.imageCredit)}
         </figcaption>
       </figure>
 
@@ -103,6 +113,7 @@ export default async function DossierPage({
           commonLabel={dict.dossier.common}
           advancedLabel={dict.dossier.advanced}
           kicker={dict.dossier.methodKicker}
+          registerLabel={dict.dossier.register}
         />
 
         {copy.research ? (
