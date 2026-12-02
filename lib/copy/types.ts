@@ -36,6 +36,7 @@ export type UiCopy = {
     method: string;
     shop: string;
     help: string;
+    primary: string;
   };
   language: {
     en: string;
@@ -92,6 +93,7 @@ export type UiCopy = {
     sources: string;
     next: string;
     backAtlas: string;
+    register: string;
   };
   pathsTitle: string;
   footer: {

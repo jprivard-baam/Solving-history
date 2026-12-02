@@ -10,6 +10,16 @@ import { getDictionary } from "@/lib/copy/get-dictionary";
 import { dossiers, getDossier } from "@/lib/dossiers";
 import { isLocale, localizedHref } from "@/lib/i18n";
 
+function localizeCredit(locale: string, credit: string) {
+  if (locale !== "fr") {
+    return credit;
+  }
+  return credit.replace(
+    "National Archaeological Museum, Athens",
+    "Musée archéologique national, Athènes",
+  );
+}
+
 export function generateStaticParams() {
   return dossiers.flatMap((d) => [
     { locale: "en", id: d.id },
@@ -61,7 +71,9 @@ export default async function DossierPage({
         <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:px-6 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
           <div>
             <p className="text-xs uppercase tracking-[0.22em] text-gold-dim">
-              {String(index + 1).padStart(2, "0")} / 22 · {copy.cardDate}
+              {copy.cardDate.trim()
+                ? `${String(index + 1).padStart(2, "0")} / 22 · ${copy.cardDate}`
+                : `${String(index + 1).padStart(2, "0")} / 22`}
             </p>
             <h1 className="font-display mt-2 text-5xl text-gold sm:text-6xl">
               {copy.title}
@@ -93,7 +105,7 @@ export default async function DossierPage({
           />
         </div>
         <figcaption className="mx-auto max-w-6xl px-4 py-3 text-sm text-muted sm:px-6">
-          {copy.imageCaption} · {meta.imageCredit}
+          {copy.imageCaption} · {localizeCredit(locale, meta.imageCredit)}
         </figcaption>
       </figure>
 
@@ -103,6 +115,7 @@ export default async function DossierPage({
           commonLabel={dict.dossier.common}
           advancedLabel={dict.dossier.advanced}
           kicker={dict.dossier.methodKicker}
+          registerLabel={dict.dossier.register}
         />
 
         {copy.research ? (

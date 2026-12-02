@@ -200,7 +200,7 @@ export function AtlasWorkspace({
           </div>
           <div className="atlas-pin-sheet-body">
             <p className="atlas-summary-meta">
-              {opened.place} · {opened.date}
+              {opened.date.trim() ? `${opened.place} · ${opened.date}` : opened.place}
             </p>
             <h2 className="atlas-summary-title">{opened.hook}</h2>
             <p className="atlas-pin-sheet-lede">{opened.lede}</p>

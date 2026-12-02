@@ -13,6 +13,7 @@ export const uiEn: UiCopy = {
     method: "Method",
     shop: "Boutique",
     help: "Help us",
+    primary: "Primary",
   },
   language: {
     en: "EN",
@@ -121,6 +122,7 @@ export const uiEn: UiCopy = {
     sources: "Working notes",
     next: "Next dossier",
     backAtlas: "Back to the atlas",
+    register: "Register",
   },
   pathsTitle: "Three paths",
   footer: {

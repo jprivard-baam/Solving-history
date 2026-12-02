@@ -141,7 +141,7 @@ function PinLaidCard({
       </div>
       <div className="atlas-summary-body">
         <p className="atlas-summary-meta">
-          {pin.place} · {pin.date}
+          {pin.date.trim() ? `${pin.place} · ${pin.date}` : pin.place}
         </p>
           <h2 className="atlas-summary-title">{pin.hook}</h2>
         <p className="atlas-summary-lede">{pin.lede}</p>
