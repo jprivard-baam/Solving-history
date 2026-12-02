@@ -150,7 +150,7 @@ const newFr = {
           "Paysage civic-cérémoniel de l’Archaïque récent. UNESCO inscrit le site comme Monumental Earthworks of Poverty Point.",
         ],
         advanced: [
-          "La fiche retient la période UNESCO. Elle n’invente pas une autre date de pose.",
+          "On nous dit que ça a pris cinq siècles.",
         ],
       },
       {
@@ -168,7 +168,7 @@ const newFr = {
           "Une colline de cette ampleur, levée vite, dont le cœur n’est pas devenu un sol, est le résidu.",
         ],
         advanced: [
-          "Cette fiche n’invente pas de masse. Le résidu est le rythme et la matière, tels que le relevé les tient.",
+          "Le résidu est le rythme et la matière.",
         ],
       },
     ],
@@ -202,7 +202,7 @@ const newFr = {
           "Centre mississippien. La fiche UNESCO WHC 198 porte le bien.",
         ],
         advanced: [
-          "La période retenue est mississippienne. Cette fiche n’invente pas une autre dynastie.",
+          "On nous dit quatorze étages, pendant des siècles.",
         ],
       },
       {
@@ -220,7 +220,7 @@ const newFr = {
           "Une colline de cette taille, faite vite, en deux poussées, est le résidu.",
         ],
         advanced: [
-          "Cette fiche n’invente pas de masse. Le résidu est l’ampleur et le rythme du chantier.",
+          "Le résidu est l’ampleur et le rythme du chantier.",
         ],
       },
     ],
@@ -255,7 +255,7 @@ const newFr = {
           "Archaïque moyen. Plus ancien que les grands centres agricoles à tertres plus tardifs.",
         ],
         advanced: [
-          "Le dossier retient la période archaïque moyenne du fichier publié. Il n’invente pas une date de pose plus serrée.",
+          "On nous dit que les grandes collines viennent après les champs.",
         ],
       },
       {
@@ -273,7 +273,7 @@ const newFr = {
           "Onze collines en rond avant les fermes : c’est le résidu.",
         ],
         advanced: [
-          "Cette fiche n’invente pas de hauteur ni de masse. Le résidu est l’ordre et le moment : un anneau avant l’agriculture.",
+          "Le résidu est l’ordre et le moment : un anneau avant l’agriculture.",
         ],
       },
     ],
@@ -325,7 +325,7 @@ const newFr = {
           "On nous dit quinze mille ans. La cour qu’on voit a été remontée il n’y a pas si longtemps.",
         ],
         advanced: [
-          "Le résidu est cet écart. Cette fiche n’invente pas de masse : le relevé dit « aussi lourde que deux éléphants ».",
+          "Le résidu est cet écart. La porte est aussi lourde que deux éléphants.",
         ],
       },
     ],
@@ -355,9 +355,9 @@ const newFr = {
       },
       {
         title: LAYER_TITLES[1],
-        common: ["Néolithique. Le dossier retient cette période."],
+        common: ["Néolithique."],
         advanced: [
-          "Le dossier ne serre pas l’année au-delà du Néolithique publié.",
+          "La période est le Néolithique.",
         ],
       },
       {
@@ -375,7 +375,7 @@ const newFr = {
           "On nous dit des druides, et des pierres du coin. Une pierre au sol a voyagé environ sept cents kilomètres.",
         ],
         advanced: [
-          "Le résidu est ce trajet. Cette fiche n’invente pas de masse.",
+          "Le résidu est ce trajet : environ sept cents kilomètres.",
         ],
       },
     ],
@@ -400,9 +400,9 @@ const newFr = {
       },
       {
         title: LAYER_TITLES[1],
-        common: ["Pueblo ancestral. Le dossier retient cette période."],
+        common: ["Pueblo ancestral."],
         advanced: [
-          "Le dossier ne serre pas l’année au-delà du Pueblo ancestral publié.",
+          "La période est le Pueblo ancestral.",
         ],
       },
       {
@@ -420,7 +420,7 @@ const newFr = {
           "On nous dit des poutres impossibles. Une poutre sèche pèse comme une ou deux personnes.",
         ],
         advanced: [
-          "Le résidu est le nombre : deux cent mille arbres qui ne poussent pas ici. Cette fiche n’invente pas d’autre masse.",
+          "Le résidu est le nombre : deux cent mille arbres qui ne poussent pas ici.",
         ],
       },
     ],
@@ -433,7 +433,7 @@ const newFr = {
     title: "Igbo-Ukwu",
     listBlurb: LIST_BLURB["igbo-ukwu"],
     cardHook: "Des insectes de bronze, coulés un par un",
-    cardDate: "Date absente du relevé",
+    cardDate: "Igbo-Ukwu",
     place: "Igbo-Ukwu, Nigeria",
     lede: "Ils ont coulé du bronze en forme de tout petits insectes, un par un. Le métal brille encore.",
     imageAlt: "Bronze coulé d’Igbo-Ukwu",
@@ -452,7 +452,7 @@ const newFr = {
           "On nous dit que ce savoir-là commence plus tard, dans d’autres royaumes.",
         ],
         advanced: [
-          "Plus tard, dans d’autres royaumes : c’est le récit. Le relevé ne donne pas d’année.",
+          "On nous dit que ce savoir-là commence plus tard, dans d’autres royaumes.",
         ],
       },
       {
@@ -470,7 +470,7 @@ const newFr = {
           "On nous dit que ce savoir-là commence plus tard. Les insectes sont là, coulés un par un, et ils brillent encore.",
         ],
         advanced: [
-          "Le résidu est ce bronze. Cette fiche n’invente pas de masse.",
+          "Le résidu est ce bronze, coulé un par un, qui brille encore.",
         ],
       },
     ],
@@ -499,7 +499,7 @@ const newFr = {
           "On nous dit les caravanes du Moyen Âge. Elle était déjà là deux mille ans avant.",
         ],
         advanced: [
-          "Le relevé tient cet écart de deux mille ans. Il ne pose pas d’année plus serrée.",
+          "Elle était déjà là deux mille ans avant les caravanes du Moyen Âge.",
         ],
       },
       {
@@ -517,7 +517,7 @@ const newFr = {
           "On nous dit les caravanes du Moyen Âge. La ville était déjà là deux mille ans avant.",
         ],
         advanced: [
-          "Le résidu est cet écart. Cette fiche n’invente pas de masse.",
+          "Le résidu est cet écart de deux mille ans.",
         ],
       },
     ],
@@ -549,7 +549,7 @@ const newFr = {
           "On nous dit que les Romains ont inventé ça. C’était déjà debout cinq siècles trop tôt.",
         ],
         advanced: [
-          "Cinq siècles trop tôt : c’est l’écart du relevé. Pas d’année plus serrée.",
+          "C’était déjà debout cinq siècles trop tôt.",
         ],
       },
       {
@@ -567,7 +567,7 @@ const newFr = {
           "On nous dit que les Romains ont inventé ça. L’ouvrage était déjà debout cinq siècles trop tôt.",
         ],
         advanced: [
-          "Le résidu est l’écart de cinq siècles, et la longueur. Cette fiche n’invente pas de masse.",
+          "Le résidu est l’écart de cinq siècles, et la longueur.",
         ],
       },
     ],
@@ -577,7 +577,7 @@ const newFr = {
     title: "Aguada Fénix",
     listBlurb: LIST_BLURB["aguada-fenix"],
     cardHook: "Plus longue que quatorze terrains de foot",
-    cardDate: "Date absente du relevé",
+    cardDate: "Aguada Fénix",
     place: "Tabasco, Mexique",
     lede: "Ils ont bâti une immense plateforme de terre, plus longue qu’une ville. Pas de pyramide de roi dessus. Juste la plateforme.",
     imageAlt: "La plateforme de terre d’Aguada Fénix, Tabasco",
@@ -594,7 +594,7 @@ const newFr = {
         title: LAYER_TITLES[1],
         common: ["On nous dit : d’abord les villages, ensuite les rois."],
         advanced: [
-          "Le relevé ne donne pas d’année. Il dit l’ordre qu’on nous raconte, pas une date de pose.",
+          "Pas de pyramide de roi sur cette plateforme.",
         ],
       },
       {
@@ -612,7 +612,7 @@ const newFr = {
           "Pas de pyramide de roi. On nous dit : d’abord les villages, ensuite les rois.",
         ],
         advanced: [
-          "Le résidu est cette table, plus longue que quatorze terrains de foot, sans pyramide. Cette fiche n’invente pas de masse.",
+          "Le résidu est cette table, plus longue que quatorze terrains de foot, sans pyramide.",
         ],
       },
     ],
@@ -641,7 +641,7 @@ const newFr = {
           "Des collines de terre ici, un siècle avant les fameuses collines d’à côté.",
         ],
         advanced: [
-          "Plus tard, plus loin, ils en ont fait de plus grandes. Un siècle avant : c’est l’écart que le relevé tient.",
+          "Plus tard, plus loin, ils en ont fait de plus grandes. Un siècle avant.",
         ],
       },
       {
@@ -655,7 +655,7 @@ const newFr = {
         title: LAYER_TITLES[3],
         common: ["On nous dit que c’est une copie. C’est l’inverse."],
         advanced: [
-          "Le résidu est l’ordre : ici d’abord, un siècle avant. Cette fiche n’invente pas de masse.",
+          "Le résidu est l’ordre : ici d’abord, un siècle avant.",
         ],
       },
     ],
@@ -665,7 +665,7 @@ const newFr = {
     title: "Nabta Playa",
     listBlurb: LIST_BLURB["nabta-playa"],
     cardHook: "Trop petit pour viser le ciel",
-    cardDate: "Date absente du relevé",
+    cardDate: "Nabta Playa",
     place: "Nabta Playa, Égypte",
     lede: "Un rond de pierres dans le désert, plus petit qu’une pièce. Ce n’est pas une grande machine du ciel. C’est un petit cercle.",
     imageAlt: "Cercle de pierre reconstitué de Nabta Playa",
@@ -683,7 +683,7 @@ const newFr = {
         title: LAYER_TITLES[1],
         common: ["On nous dit le plus vieil observatoire du monde."],
         advanced: [
-          "« Le plus vieil » est le récit. Le relevé ne donne pas d’année.",
+          "On nous dit le plus vieil observatoire du monde.",
         ],
       },
       {
@@ -701,7 +701,7 @@ const newFr = {
           "On nous dit le plus vieil observatoire du monde. Il est trop petit pour viser le ciel.",
         ],
         advanced: [
-          "Le résidu est la taille. Cette fiche n’invente pas de masse.",
+          "Le résidu est la taille : trop petit pour viser le ciel.",
         ],
       },
     ],
@@ -730,7 +730,7 @@ const newFr = {
           "Plus de sept mille ans. Archaïque. On nous dit que les monuments commencent beaucoup plus tard.",
         ],
         advanced: [
-          "Le relevé tient « plus de sept mille ans » et l’Archaïque. Il ne serre pas l’année davantage.",
+          "Plus de sept mille ans, à l’Archaïque.",
         ],
       },
       {
@@ -748,7 +748,7 @@ const newFr = {
           "Plus de sept mille ans. On nous dit que les monuments commencent beaucoup plus tard. C’est la plus ancienne tombe de ce genre que l’on connaisse au nord.",
         ],
         advanced: [
-          "Le résidu est cet âge. Cette fiche n’invente pas de masse.",
+          "Le résidu est cet âge : plus de sept mille ans.",
         ],
       },
     ],
@@ -777,7 +777,7 @@ const newFr = {
           "Haida. On nous dit que le bois ne dure pas. Ils sont encore là.",
         ],
         advanced: [
-          "Le relevé ne donne pas d’année. Il retient Haida, et des poteaux encore debout dans le vent.",
+          "Haida. Des poteaux encore debout dans le vent.",
         ],
       },
       {
@@ -795,7 +795,7 @@ const newFr = {
           "On nous dit que le bois ne dure pas. Dix maisons et trente-deux poteaux sont encore là.",
         ],
         advanced: [
-          "Le résidu est ce bois encore debout. Cette fiche n’invente pas de masse.",
+          "Le résidu est ce bois encore debout.",
         ],
       },
     ],
